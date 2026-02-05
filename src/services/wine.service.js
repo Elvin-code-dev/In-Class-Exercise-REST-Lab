@@ -1,3 +1,4 @@
+
 import wines from "../data/wines.js";
 
 let nextId = Math.max(...wines.map((w) => w.id)) + 1;
